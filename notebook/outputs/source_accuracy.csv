@@ -1,0 +1,8 @@
+source,test_images,accuracy
+single_capture,207,1.0
+paired_defectfree_stain,67,0.821
+numbered_with_processed,60,0.9
+A_video_sequence,37,0.865
+defect_free_roll,21,1.0
+timestamp_chrono,19,1.0
+timestamp_session,6,0.667

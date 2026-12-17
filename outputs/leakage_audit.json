@@ -1,0 +1,13 @@
+{
+  "random_split_leak_rate_mean": 0.2357314148681055,
+  "random_split_leak_rate_std": 0.015357086471544715,
+  "our_split_leak_rate": 0.0,
+  "random_leaked_test_images_example_seed": 93,
+  "random_leaked_by_source_example_seed": {
+    "numbered_with_processed": 58,
+    "defect_free_roll": 16,
+    "paired_defectfree_stain": 11,
+    "timestamp_session": 5,
+    "exp_copies": 3
+  }
+}

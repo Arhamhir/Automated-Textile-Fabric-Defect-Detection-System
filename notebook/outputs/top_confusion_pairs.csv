@@ -1,0 +1,9 @@
+true,predicted,count
+stain,defect free,7
+Broken stitch,Needle mark,5
+defect free,stain,5
+horizontal,Vertical,4
+hole,horizontal,1
+Vertical,hole,1
+hole,lines,1
+lines,hole,1

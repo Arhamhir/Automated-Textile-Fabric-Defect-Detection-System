@@ -1,0 +1,418 @@
+path,label,source,y_true,y_pred,confidence,correct,predicted_label
+data/Dataset/Broken stitch/A_02_100.jpg,Broken stitch,A_video_sequence,0,1,0.9792219,False,Needle mark
+data/Dataset/Broken stitch/A_02_101.jpg,Broken stitch,A_video_sequence,0,1,0.8904654,False,Needle mark
+data/Dataset/Broken stitch/A_02_102.jpg,Broken stitch,A_video_sequence,0,0,0.98421246,True,Broken stitch
+data/Dataset/Broken stitch/A_02_103.jpg,Broken stitch,A_video_sequence,0,1,0.84307975,False,Needle mark
+data/Dataset/Broken stitch/A_02_104.jpg,Broken stitch,A_video_sequence,0,1,0.77494985,False,Needle mark
+data/Dataset/Broken stitch/A_02_105.jpg,Broken stitch,A_video_sequence,0,1,0.89386296,False,Needle mark
+data/Dataset/Broken stitch/A_02_106.jpg,Broken stitch,A_video_sequence,0,0,0.9897939,True,Broken stitch
+data/Dataset/Broken stitch/A_02_107.jpg,Broken stitch,A_video_sequence,0,0,0.985634,True,Broken stitch
+data/Dataset/Broken stitch/A_02_108.jpg,Broken stitch,A_video_sequence,0,0,0.9546353,True,Broken stitch
+data/Dataset/Broken stitch/A_02_109.jpg,Broken stitch,A_video_sequence,0,0,0.97075796,True,Broken stitch
+data/Dataset/Broken stitch/A_02_110.jpg,Broken stitch,A_video_sequence,0,0,0.9940128,True,Broken stitch
+data/Dataset/Broken stitch/A_02_111.jpg,Broken stitch,A_video_sequence,0,0,0.98808926,True,Broken stitch
+data/Dataset/Broken stitch/A_02_112.jpg,Broken stitch,A_video_sequence,0,0,0.95522505,True,Broken stitch
+data/Dataset/Needle mark/A_08_097.jpg,Needle mark,A_video_sequence,1,1,0.997943,True,Needle mark
+data/Dataset/Needle mark/A_08_098.jpg,Needle mark,A_video_sequence,1,1,0.9962835,True,Needle mark
+data/Dataset/Needle mark/A_08_099.jpg,Needle mark,A_video_sequence,1,1,0.9862299,True,Needle mark
+data/Dataset/Needle mark/A_08_100.jpg,Needle mark,A_video_sequence,1,1,0.998273,True,Needle mark
+data/Dataset/Needle mark/A_08_101.jpg,Needle mark,A_video_sequence,1,1,0.994021,True,Needle mark
+data/Dataset/Needle mark/A_08_102.jpg,Needle mark,A_video_sequence,1,1,0.8532097,True,Needle mark
+data/Dataset/Needle mark/A_08_103.jpg,Needle mark,A_video_sequence,1,1,0.9865791,True,Needle mark
+data/Dataset/Needle mark/A_08_104.jpg,Needle mark,A_video_sequence,1,1,0.99353254,True,Needle mark
+data/Dataset/Needle mark/A_08_105.jpg,Needle mark,A_video_sequence,1,1,0.7847338,True,Needle mark
+data/Dataset/Needle mark/A_08_106.jpg,Needle mark,A_video_sequence,1,1,0.9919735,True,Needle mark
+data/Dataset/Needle mark/A_08_107.jpg,Needle mark,A_video_sequence,1,1,0.94772387,True,Needle mark
+data/Dataset/Needle mark/A_08_108.jpg,Needle mark,A_video_sequence,1,1,0.97861457,True,Needle mark
+data/Dataset/Pinched fabric/A_03_097.jpg,Pinched fabric,A_video_sequence,2,2,0.99905664,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_098.jpg,Pinched fabric,A_video_sequence,2,2,0.99998367,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_099.jpg,Pinched fabric,A_video_sequence,2,2,0.9992312,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_100.jpg,Pinched fabric,A_video_sequence,2,2,0.9998883,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_101.jpg,Pinched fabric,A_video_sequence,2,2,0.9995596,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_102.jpg,Pinched fabric,A_video_sequence,2,2,0.9754292,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_103.jpg,Pinched fabric,A_video_sequence,2,2,0.9983632,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_104.jpg,Pinched fabric,A_video_sequence,2,2,0.9772539,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_105.jpg,Pinched fabric,A_video_sequence,2,2,0.9996532,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_106.jpg,Pinched fabric,A_video_sequence,2,2,0.9998642,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_107.jpg,Pinched fabric,A_video_sequence,2,2,0.9997056,True,Pinched fabric
+data/Dataset/Pinched fabric/A_03_108.jpg,Pinched fabric,A_video_sequence,2,2,0.9996748,True,Pinched fabric
+data/Dataset/Vertical/17.jpg,Vertical,numbered_with_processed,3,5,0.6781577,False,hole
+data/Dataset/Vertical/17_processed (1).jpg,Vertical,numbered_with_processed,3,3,0.8684009,True,Vertical
+data/Dataset/Vertical/17_processed (2).jpg,Vertical,numbered_with_processed,3,3,0.9800135,True,Vertical
+data/Dataset/Vertical/17_processed (3).jpg,Vertical,numbered_with_processed,3,3,0.960635,True,Vertical
+data/Dataset/Vertical/18.jpg,Vertical,numbered_with_processed,3,3,0.9321142,True,Vertical
+data/Dataset/Vertical/18_processed (1).jpg,Vertical,numbered_with_processed,3,3,0.9935421,True,Vertical
+data/Dataset/Vertical/18_processed (2).jpg,Vertical,numbered_with_processed,3,3,0.9808946,True,Vertical
+data/Dataset/Vertical/18_processed (3).jpg,Vertical,numbered_with_processed,3,3,0.98669225,True,Vertical
+data/Dataset/Vertical/20.jpg,Vertical,numbered_with_processed,3,3,0.9635941,True,Vertical
+data/Dataset/Vertical/20_processed (1).jpg,Vertical,numbered_with_processed,3,3,0.99780554,True,Vertical
+data/Dataset/Vertical/20_processed (2).jpg,Vertical,numbered_with_processed,3,3,0.99835074,True,Vertical
+data/Dataset/Vertical/20_processed (3).jpg,Vertical,numbered_with_processed,3,3,0.9992655,True,Vertical
+data/Dataset/Vertical/6.jpg,Vertical,numbered_with_processed,3,3,0.9665309,True,Vertical
+data/Dataset/Vertical/6_processed (1).jpg,Vertical,numbered_with_processed,3,3,0.99829453,True,Vertical
+data/Dataset/Vertical/6_processed (2).jpg,Vertical,numbered_with_processed,3,3,0.998374,True,Vertical
+data/Dataset/Vertical/6_processed (3).jpg,Vertical,numbered_with_processed,3,3,0.9987067,True,Vertical
+data/Dataset/defect free/0010_000_00.png,defect free,defect_free_roll,4,4,0.9995902,True,defect free
+data/Dataset/defect free/0010_000_01.png,defect free,defect_free_roll,4,4,0.9993723,True,defect free
+data/Dataset/defect free/0010_000_02.png,defect free,defect_free_roll,4,4,0.9978764,True,defect free
+data/Dataset/defect free/0010_000_03.png,defect free,defect_free_roll,4,4,0.99968314,True,defect free
+data/Dataset/defect free/0010_000_04.png,defect free,defect_free_roll,4,4,0.9985678,True,defect free
+data/Dataset/defect free/0010_000_05.png,defect free,defect_free_roll,4,4,0.9998246,True,defect free
+data/Dataset/defect free/0010_000_06.png,defect free,defect_free_roll,4,4,0.9999039,True,defect free
+data/Dataset/defect free/0011_000_00.png,defect free,defect_free_roll,4,4,0.99976796,True,defect free
+data/Dataset/defect free/0011_000_01.png,defect free,defect_free_roll,4,4,0.9931005,True,defect free
+data/Dataset/defect free/0011_000_02.png,defect free,defect_free_roll,4,4,0.99898964,True,defect free
+data/Dataset/defect free/0011_000_03.png,defect free,defect_free_roll,4,4,0.9994011,True,defect free
+data/Dataset/defect free/0011_000_04.png,defect free,defect_free_roll,4,4,0.99763143,True,defect free
+data/Dataset/defect free/0011_000_05.png,defect free,defect_free_roll,4,4,0.9966647,True,defect free
+data/Dataset/defect free/0011_000_06.png,defect free,defect_free_roll,4,4,0.99995935,True,defect free
+data/Dataset/defect free/0015_000_00.png,defect free,defect_free_roll,4,4,0.99960536,True,defect free
+data/Dataset/defect free/0015_000_01.png,defect free,defect_free_roll,4,4,0.9948726,True,defect free
+data/Dataset/defect free/0015_000_02.png,defect free,defect_free_roll,4,4,0.9985909,True,defect free
+data/Dataset/defect free/0015_000_03.png,defect free,defect_free_roll,4,4,0.99963105,True,defect free
+data/Dataset/defect free/0015_000_04.png,defect free,defect_free_roll,4,4,0.99970216,True,defect free
+data/Dataset/defect free/0015_000_05.png,defect free,defect_free_roll,4,4,0.99000144,True,defect free
+data/Dataset/defect free/0015_000_06.png,defect free,defect_free_roll,4,4,0.99983,True,defect free
+data/Dataset/defect free/00bd30945ae5fb701316505594.jpg,defect free,single_capture,4,4,0.99773645,True,defect free
+data/Dataset/defect free/010ec075a90a44f11630314333.jpg,defect free,single_capture,4,4,0.99414366,True,defect free
+data/Dataset/defect free/01ee140a884d7c5a1427032603.jpg,defect free,single_capture,4,4,0.98636717,True,defect free
+data/Dataset/defect free/04fd457540e595531006031781.jpg,defect free,single_capture,4,4,0.997849,True,defect free
+data/Dataset/defect free/0526e526baab17200830084844.jpg,defect free,single_capture,4,4,0.9991478,True,defect free
+data/Dataset/defect free/0711d76a302cfca10914020662.jpg,defect free,single_capture,4,4,0.9997824,True,defect free
+data/Dataset/defect free/07a3aa0679059b5a0943521846.jpg,defect free,single_capture,4,4,0.99946934,True,defect free
+data/Dataset/defect free/09a17cd181cbf2cc0832118232.jpg,defect free,single_capture,4,4,0.9910953,True,defect free
+data/Dataset/defect free/0a42484bbb3611461054187776.jpg,defect free,single_capture,4,4,0.9937078,True,defect free
+data/Dataset/defect free/0addfbb5fd1b78c00939372175.jpg,defect free,single_capture,4,4,0.9995968,True,defect free
+data/Dataset/defect free/0b3909e21777032a1050031812.jpg,defect free,single_capture,4,4,0.9959461,True,defect free
+data/Dataset/defect free/0cc8dc48dd9cd4f21329507731.jpg,defect free,single_capture,4,4,0.993874,True,defect free
+data/Dataset/defect free/0cdc1bf7685dccce0935217961.jpg,defect free,single_capture,4,4,0.99776185,True,defect free
+data/Dataset/defect free/0e307dc8543eb24c0921181785.jpg,defect free,single_capture,4,4,0.9993523,True,defect free
+data/Dataset/defect free/0ef41469240b15d50943338476.jpg,defect free,single_capture,4,4,0.9992161,True,defect free
+data/Dataset/defect free/0f33f6bb6e2cc9771339324091.jpg,defect free,single_capture,4,4,0.99741626,True,defect free
+data/Dataset/defect free/116ff371cbda63271241042313.jpg,defect free,single_capture,4,4,0.99861324,True,defect free
+data/Dataset/defect free/11800e8b06c5b37f0940213693.jpg,defect free,single_capture,4,4,0.9626974,True,defect free
+data/Dataset/defect free/14.jpg,defect free,paired_defectfree_stain,4,4,0.60958326,True,defect free
+data/Dataset/defect free/141e436303dc6e060957335402.jpg,defect free,single_capture,4,4,0.9947247,True,defect free
+data/Dataset/defect free/1531e81eb353daf31345270191.jpg,defect free,single_capture,4,4,0.99476576,True,defect free
+data/Dataset/defect free/17.jpg,defect free,paired_defectfree_stain,4,4,0.72005147,True,defect free
+data/Dataset/defect free/1818f22590bbf2fc0905031533.jpg,defect free,single_capture,4,4,0.9959196,True,defect free
+data/Dataset/defect free/1981a1e32125d17a0916213383.jpg,defect free,single_capture,4,4,0.9959347,True,defect free
+data/Dataset/defect free/1aadc2c2fd5a0b320830172152.jpg,defect free,single_capture,4,4,0.999276,True,defect free
+data/Dataset/defect free/1b3e37359e541e831247074685.jpg,defect free,single_capture,4,4,0.9975541,True,defect free
+data/Dataset/defect free/1b70bf37e3e822260824448286.jpg,defect free,single_capture,4,4,0.99844223,True,defect free
+data/Dataset/defect free/1c9d6fa2561695790854465535.jpg,defect free,single_capture,4,4,0.9999726,True,defect free
+data/Dataset/defect free/2.jpg,defect free,paired_defectfree_stain,4,4,0.5731652,True,defect free
+data/Dataset/defect free/2011b2ba8d8ebdb61057541313.jpg,defect free,single_capture,4,4,0.99129677,True,defect free
+data/Dataset/defect free/20652aa8d34ad93f1236446671.jpg,defect free,single_capture,4,4,0.99920976,True,defect free
+data/Dataset/defect free/20ef5c2e452daeca1346141182.jpg,defect free,single_capture,4,4,0.99496293,True,defect free
+data/Dataset/defect free/2222af4bc89c01fd0853531051.jpg,defect free,single_capture,4,4,0.99892163,True,defect free
+data/Dataset/defect free/229d5fd09022ebbf0947028392.jpg,defect free,single_capture,4,4,0.9974552,True,defect free
+data/Dataset/defect free/235211a3f650d9081032084574.jpg,defect free,single_capture,4,4,0.96976936,True,defect free
+data/Dataset/defect free/23a6e743b19b343a0904123962.jpg,defect free,single_capture,4,4,0.9936206,True,defect free
+data/Dataset/defect free/25519b63b5d651081051362813.jpg,defect free,single_capture,4,4,0.9862294,True,defect free
+data/Dataset/defect free/259ff1da883a7e4f0825131192.jpg,defect free,single_capture,4,4,0.99877447,True,defect free
+data/Dataset/defect free/25c54bd352538daf0830002674.jpg,defect free,single_capture,4,4,0.9994041,True,defect free
+data/Dataset/defect free/25e384d402fcc8981056570085.jpg,defect free,single_capture,4,4,0.9916198,True,defect free
+data/Dataset/defect free/266279fcf18121980905044645.jpg,defect free,single_capture,4,4,0.9997248,True,defect free
+data/Dataset/defect free/27.jpg,defect free,paired_defectfree_stain,4,8,0.7180294,False,stain
+data/Dataset/defect free/28095152dd5ecb931237313373.jpg,defect free,single_capture,4,4,0.99832493,True,defect free
+data/Dataset/defect free/28c13e90747b3c2d0938586445.jpg,defect free,single_capture,4,4,0.9982838,True,defect free
+data/Dataset/defect free/29.jpg,defect free,paired_defectfree_stain,4,4,0.5327475,True,defect free
+data/Dataset/defect free/29ffbff45dc5a41b0944151982.jpg,defect free,single_capture,4,4,0.9991879,True,defect free
+data/Dataset/defect free/2aa5f2f180a207a71208347156.jpg,defect free,single_capture,4,4,0.9950035,True,defect free
+data/Dataset/defect free/3163eca54451fc570906525845.jpg,defect free,single_capture,4,4,0.9973816,True,defect free
+data/Dataset/defect free/31fed14a025417491240087035.jpg,defect free,single_capture,4,4,0.9960663,True,defect free
+data/Dataset/defect free/334b972d954ef96d0906525574.jpg,defect free,single_capture,4,4,0.9962542,True,defect free
+data/Dataset/defect free/37628263563189fc1006491215.jpg,defect free,single_capture,4,4,0.99856216,True,defect free
+data/Dataset/defect free/3800975d980aeca80827479894.jpg,defect free,single_capture,4,4,0.99755967,True,defect free
+data/Dataset/defect free/3a77305ee4bba0d60944152253.jpg,defect free,single_capture,4,4,0.9975816,True,defect free
+data/Dataset/defect free/3a8b9e494d2badee1024027003.jpg,defect free,single_capture,4,4,0.9902621,True,defect free
+data/Dataset/defect free/3a9df62083e8ba7f1222218522.jpg,defect free,single_capture,4,4,0.9946042,True,defect free
+data/Dataset/defect free/3ca1e1574c40c4ab1505549201.jpg,defect free,single_capture,4,4,0.9847926,True,defect free
+data/Dataset/defect free/3f1dedabc3d14d2f0838226934.jpg,defect free,single_capture,4,4,0.9692314,True,defect free
+data/Dataset/defect free/3f62fc9be7da122c1359241544.jpg,defect free,single_capture,4,4,0.98408693,True,defect free
+data/Dataset/defect free/3f8968d7216a60611630580103.jpg,defect free,single_capture,4,4,0.9993599,True,defect free
+data/Dataset/defect free/3fac3159181841df0840360875.jpg,defect free,single_capture,4,4,0.9997925,True,defect free
+data/Dataset/defect free/40be9215bc8ed4270939190183.jpg,defect free,single_capture,4,4,0.9978198,True,defect free
+data/Dataset/defect free/41cd869d279e5d6f0824027294.jpg,defect free,single_capture,4,4,0.9983165,True,defect free
+data/Dataset/defect free/4320e13f00259c931601470333.jpg,defect free,single_capture,4,4,0.9985215,True,defect free
+data/Dataset/defect free/43d4e792dcc2cf521030023721.jpg,defect free,single_capture,4,4,0.99958163,True,defect free
+data/Dataset/defect free/44.jpg,defect free,paired_defectfree_stain,4,8,0.5493931,False,stain
+data/Dataset/defect free/4412592de010594a1244573242.jpg,defect free,single_capture,4,4,0.9921744,True,defect free
+data/Dataset/defect free/46.jpg,defect free,paired_defectfree_stain,4,4,0.43398306,True,defect free
+data/Dataset/defect free/464f4d796d0f1c0e1312196156.jpg,defect free,single_capture,4,4,0.99944943,True,defect free
+data/Dataset/defect free/470fd68c61da193f0920537862.jpg,defect free,single_capture,4,4,0.99972373,True,defect free
+data/Dataset/defect free/4762f5de8486334b1633111953.jpg,defect free,single_capture,4,4,0.99848676,True,defect free
+data/Dataset/defect free/477b972ccfb034b71553208831.jpg,defect free,single_capture,4,4,0.9908902,True,defect free
+data/Dataset/defect free/480bbdaa6e6ea87e0940558023.jpg,defect free,single_capture,4,4,0.99103385,True,defect free
+data/Dataset/defect free/487aea1a5bf105b10937276033.jpg,defect free,single_capture,4,4,0.99920887,True,defect free
+data/Dataset/defect free/48beb032fa8df4da0849032315.jpg,defect free,single_capture,4,4,0.9998987,True,defect free
+data/Dataset/defect free/4941fb5442de68e80900445721.jpg,defect free,single_capture,4,4,0.9988545,True,defect free
+data/Dataset/defect free/4a183181e081a11d1605124823.jpg,defect free,single_capture,4,4,0.9938351,True,defect free
+data/Dataset/defect free/4be1d348090de4ff0910025925.jpg,defect free,single_capture,4,4,0.99849844,True,defect free
+data/Dataset/defect free/4cae0708547caa250930444642.jpg,defect free,single_capture,4,4,0.957389,True,defect free
+data/Dataset/defect free/4ec812df8709f2810835204921.jpg,defect free,single_capture,4,4,0.999889,True,defect free
+data/Dataset/defect free/5138c14b6e0632251019134332.jpg,defect free,single_capture,4,4,0.99974984,True,defect free
+data/Dataset/defect free/524ee30dce6956591240381385.jpg,defect free,single_capture,4,4,0.99969375,True,defect free
+data/Dataset/defect free/52e06597dbc26d131005460871.jpg,defect free,single_capture,4,4,0.98483515,True,defect free
+data/Dataset/defect free/5435828d3808ab9a1340219863.jpg,defect free,single_capture,4,4,0.99068636,True,defect free
+data/Dataset/defect free/5696c45557faad940935119263.jpg,defect free,single_capture,4,4,0.9965161,True,defect free
+data/Dataset/defect free/56f1990dec3b41170905044916.jpg,defect free,single_capture,4,4,0.9985545,True,defect free
+data/Dataset/defect free/57.jpg,defect free,paired_defectfree_stain,4,4,0.85428876,True,defect free
+data/Dataset/defect free/581d99b0e841080d1239532246.jpg,defect free,single_capture,4,4,0.991859,True,defect free
+data/Dataset/defect free/589dff75c31ab4011242285351.jpg,defect free,single_capture,4,4,0.9980902,True,defect free
+data/Dataset/defect free/59.jpg,defect free,paired_defectfree_stain,4,8,0.82243496,False,stain
+data/Dataset/defect free/5a9079574da4ab1a0936100603.jpg,defect free,single_capture,4,4,0.84398115,True,defect free
+data/Dataset/defect free/5afe59d0ea987ba71008176356.jpg,defect free,single_capture,4,4,0.9973718,True,defect free
+data/Dataset/defect free/5e2fd990ded12abb1539305295.jpg,defect free,single_capture,4,4,0.99947256,True,defect free
+data/Dataset/defect free/5fb2abda4d3874a90808187182.jpg,defect free,single_capture,4,4,0.9985459,True,defect free
+data/Dataset/defect free/64.jpg,defect free,paired_defectfree_stain,4,8,0.98602563,False,stain
+data/Dataset/defect free/6410493304e77a4e0933436402.jpg,defect free,single_capture,4,4,0.9906545,True,defect free
+data/Dataset/defect free/652abcb866cde2a11014147872.jpg,defect free,single_capture,4,4,0.9994299,True,defect free
+data/Dataset/defect free/6544e2b0138cad1e1225209242.jpg,defect free,single_capture,4,4,0.9969523,True,defect free
+data/Dataset/defect free/668c9b0d56504d991337594312.jpg,defect free,single_capture,4,4,0.99324036,True,defect free
+data/Dataset/defect free/675525f5399477ad0849553024.jpg,defect free,single_capture,4,4,0.9777899,True,defect free
+data/Dataset/defect free/69eee5f0700d979c0835591954.jpg,defect free,single_capture,4,4,0.9960652,True,defect free
+data/Dataset/defect free/6ce0b581907de9fe1202280694.jpg,defect free,single_capture,4,4,0.9969459,True,defect free
+data/Dataset/defect free/6d35c8e35bb0dc650812576366.jpg,defect free,single_capture,4,4,0.9997775,True,defect free
+data/Dataset/defect free/6d9d9c00e8428a721513587281.jpg,defect free,single_capture,4,4,0.97789997,True,defect free
+data/Dataset/defect free/6fd3d9181b587a380832575874.jpg,defect free,single_capture,4,4,0.99486345,True,defect free
+data/Dataset/defect free/703579ca711fb9910916278722.jpg,defect free,single_capture,4,4,0.99946135,True,defect free
+data/Dataset/defect free/7127bba91c7708260838341683.jpg,defect free,single_capture,4,4,0.99568486,True,defect free
+data/Dataset/defect free/717c734020cc5b1e0936514872.jpg,defect free,single_capture,4,4,0.99817,True,defect free
+data/Dataset/defect free/73088608140b71070918004521.jpg,defect free,single_capture,4,4,0.9877309,True,defect free
+data/Dataset/defect free/750cf26d7dea6c111455455325.jpg,defect free,single_capture,4,4,0.9994832,True,defect free
+data/Dataset/defect free/7642029ea5e74d860856002266.jpg,defect free,single_capture,4,4,0.99887973,True,defect free
+data/Dataset/defect free/7665b8af7d4cf3e30809070363.jpg,defect free,single_capture,4,4,0.9602951,True,defect free
+data/Dataset/defect free/7827f385fd7300ba0838132536.jpg,defect free,single_capture,4,4,0.9992206,True,defect free
+data/Dataset/defect free/784e8a175cf483cc0918179001.jpg,defect free,single_capture,4,4,0.99969745,True,defect free
+data/Dataset/defect free/7b8cdd40b7976f090850158952.jpg,defect free,single_capture,4,4,0.9985362,True,defect free
+data/Dataset/defect free/7c0175799ed099400758289514.jpg,defect free,single_capture,4,4,0.99627644,True,defect free
+data/Dataset/defect free/7e0911fbb09533a21343190622.jpg,defect free,single_capture,4,4,0.9762991,True,defect free
+data/Dataset/defect free/7ebb1a5afc516c940949315082.jpg,defect free,single_capture,4,4,0.9996718,True,defect free
+data/Dataset/defect free/7f1f09311c282c251334083215.jpg,defect free,single_capture,4,4,0.9972792,True,defect free
+data/Dataset/defect free/7f600eb4ce0daddc0904036463.jpg,defect free,single_capture,4,4,0.98201996,True,defect free
+data/Dataset/defect free/7f78a527a00b18600839085414.jpg,defect free,single_capture,4,4,0.96880263,True,defect free
+data/Dataset/defect free/81adc4b90c9a31a31009556914.jpg,defect free,single_capture,4,4,0.9903362,True,defect free
+data/Dataset/defect free/820f3021f179c6560847149232.jpg,defect free,single_capture,4,4,0.99934214,True,defect free
+data/Dataset/defect free/82effb6f2cc67eaa0917203342.jpg,defect free,single_capture,4,4,0.9822618,True,defect free
+data/Dataset/defect free/8344fef67731a3400940192743.jpg,defect free,single_capture,4,4,0.99972206,True,defect free
+data/Dataset/defect free/847331f56fe77ade1208387564.jpg,defect free,single_capture,4,4,0.9989172,True,defect free
+data/Dataset/defect free/86ac754aa166cf951233026542.jpg,defect free,single_capture,4,4,0.99573827,True,defect free
+data/Dataset/defect free/87902f5caeeb1f640841119752.jpg,defect free,single_capture,4,4,0.99372077,True,defect free
+data/Dataset/defect free/87ba3d4f9780bf260819509586.jpg,defect free,single_capture,4,4,0.99888223,True,defect free
+data/Dataset/defect free/88e60ffa2003871f1547398724.jpg,defect free,single_capture,4,4,0.97892773,True,defect free
+data/Dataset/defect free/89abed76f2590d4c0812422926.jpg,defect free,single_capture,4,4,0.9985298,True,defect free
+data/Dataset/defect free/8adf4e1784b838cd1234531526.jpg,defect free,single_capture,4,4,0.9998012,True,defect free
+data/Dataset/defect free/8b5585448cdabc1c0918005384.jpg,defect free,single_capture,4,4,0.9918972,True,defect free
+data/Dataset/defect free/8c58d25d64bafd2f0828121061.jpg,defect free,single_capture,4,4,0.9996105,True,defect free
+data/Dataset/defect free/8cf134113f349bc40836025662.jpg,defect free,single_capture,4,4,0.99764675,True,defect free
+data/Dataset/defect free/8e63554dd24808190828540763.jpg,defect free,single_capture,4,4,0.99950063,True,defect free
+data/Dataset/defect free/8e63dae71ac015280806099406.jpg,defect free,single_capture,4,4,0.99893326,True,defect free
+data/Dataset/defect free/908109d7f6ec8add1336157703.jpg,defect free,single_capture,4,4,0.976076,True,defect free
+data/Dataset/defect free/9105129a25427bf91315301485.jpg,defect free,single_capture,4,4,0.9962632,True,defect free
+data/Dataset/defect free/921bc2eb6ea6ef6b0938196635.jpg,defect free,single_capture,4,4,0.99947304,True,defect free
+data/Dataset/defect free/96d1da84511110820947027321.jpg,defect free,single_capture,4,4,0.99929166,True,defect free
+data/Dataset/defect free/974e1a45d22f06fc0827208281.jpg,defect free,single_capture,4,4,0.96164423,True,defect free
+data/Dataset/defect free/98a7a1ee01f37db01353113764.jpg,defect free,single_capture,4,4,0.95664525,True,defect free
+data/Dataset/defect free/9b1baba7824a8f471240380311.jpg,defect free,single_capture,4,4,0.99990284,True,defect free
+data/Dataset/defect free/9c93ccaf9e210cc70825574586.jpg,defect free,single_capture,4,4,0.9998559,True,defect free
+data/Dataset/defect free/9c975e432d4db7dc1022134461.jpg,defect free,single_capture,4,4,0.99842334,True,defect free
+data/Dataset/defect free/9d8b49ae039599711554134031.jpg,defect free,single_capture,4,4,0.9930797,True,defect free
+data/Dataset/defect free/9e609544270b0fc81537442051.jpg,defect free,single_capture,4,4,0.9908578,True,defect free
+data/Dataset/defect free/9eee8dc26ff470201010009431.jpg,defect free,single_capture,4,4,0.9960032,True,defect free
+data/Dataset/defect free/a033ba3487335eef1005461413.jpg,defect free,single_capture,4,4,0.99801767,True,defect free
+data/Dataset/defect free/a344786114b47ed11024458346.jpg,defect free,single_capture,4,4,0.9990637,True,defect free
+data/Dataset/defect free/a3f160ace88922c71042042941.jpg,defect free,single_capture,4,4,0.9996718,True,defect free
+data/Dataset/defect free/a444ffc61d29d9b70802286086.jpg,defect free,single_capture,4,4,0.99837214,True,defect free
+data/Dataset/defect free/a4e938afe9a753670910181774.jpg,defect free,single_capture,4,4,0.9936686,True,defect free
+data/Dataset/defect free/a5d6d44051029e9a0954367235.jpg,defect free,single_capture,4,4,0.9998982,True,defect free
+data/Dataset/defect free/a8e6c71a28d338c61206478296.jpg,defect free,single_capture,4,4,0.9924049,True,defect free
+data/Dataset/defect free/a92cc895199cbe4f1451304251.jpg,defect free,single_capture,4,4,0.99887246,True,defect free
+data/Dataset/defect free/aacd8ca93b384ce41344053285.jpg,defect free,single_capture,4,4,0.99360025,True,defect free
+data/Dataset/defect free/ad055e55cbc6993e0810409951.jpg,defect free,single_capture,4,4,0.992916,True,defect free
+data/Dataset/defect free/ad7de252558e171e0829121526.jpg,defect free,single_capture,4,4,0.9982237,True,defect free
+data/Dataset/defect free/ae4f83b98116da5e1231586806.jpg,defect free,single_capture,4,4,0.9954945,True,defect free
+data/Dataset/defect free/b0562c08413197281238528576.jpg,defect free,single_capture,4,4,0.9992242,True,defect free
+data/Dataset/defect free/b4be9e78108c87d10855222444.jpg,defect free,single_capture,4,4,0.99696344,True,defect free
+data/Dataset/defect free/b755f43bfee234640846094884.jpg,defect free,single_capture,4,4,0.99961674,True,defect free
+data/Dataset/defect free/b87f9f5ec349d2d10938390646.jpg,defect free,single_capture,4,4,0.99983263,True,defect free
+data/Dataset/defect free/b8b7b108f19d0bf51514206314.jpg,defect free,single_capture,4,4,0.9955343,True,defect free
+data/Dataset/defect free/ba51946c47b779dd0929591765.jpg,defect free,single_capture,4,4,0.9993711,True,defect free
+data/Dataset/defect free/bad005ad157b69721019134071.jpg,defect free,single_capture,4,4,0.97384256,True,defect free
+data/Dataset/defect free/bbb064bf079e58b21036169881.jpg,defect free,single_capture,4,4,0.9825508,True,defect free
+data/Dataset/defect free/be556b4e829dd6231005079001.jpg,defect free,single_capture,4,4,0.99933726,True,defect free
+data/Dataset/defect free/beb35c8e2627285e0915589161.jpg,defect free,single_capture,4,4,0.9928301,True,defect free
+data/Dataset/defect free/c1817c8cb2f4eebd1002553601.jpg,defect free,single_capture,4,4,0.9793825,True,defect free
+data/Dataset/defect free/c2c92710236990861210143193.jpg,defect free,single_capture,4,4,0.9980475,True,defect free
+data/Dataset/defect free/c38a71fa773aa56f1517298223.jpg,defect free,single_capture,4,4,0.9969001,True,defect free
+data/Dataset/defect free/c50e1ce727d3eb031331117571.jpg,defect free,single_capture,4,4,0.9981579,True,defect free
+data/Dataset/defect free/c61b3ac10b08d1410903530813.jpg,defect free,single_capture,4,4,0.985202,True,defect free
+data/Dataset/defect free/c6a5debaed754ca31629187952.jpg,defect free,single_capture,4,4,0.9987863,True,defect free
+data/Dataset/defect free/c71d53de1f1bdc0e1027534115.jpg,defect free,single_capture,4,4,0.98752606,True,defect free
+data/Dataset/defect free/c74cb14700a794210914459124.jpg,defect free,single_capture,4,4,0.9984968,True,defect free
+data/Dataset/defect free/cbc01a93cd85e90b1340588096.jpg,defect free,single_capture,4,4,0.9977126,True,defect free
+data/Dataset/defect free/cc87b8e2380de8171052163575.jpg,defect free,single_capture,4,4,0.9997017,True,defect free
+data/Dataset/defect free/ce0d235052dbf5551238054094.jpg,defect free,single_capture,4,4,0.99807644,True,defect free
+data/Dataset/defect free/ce5cf6958b78e3411314565223.jpg,defect free,single_capture,4,4,0.9911488,True,defect free
+data/Dataset/defect free/d665ffcbe1e618091341321641.jpg,defect free,single_capture,4,4,0.99623126,True,defect free
+data/Dataset/defect free/d67438d3871da8fe1001392192.jpg,defect free,single_capture,4,4,0.99915195,True,defect free
+data/Dataset/defect free/d93ebb27b6e7bb621427033406.jpg,defect free,single_capture,4,4,0.99597,True,defect free
+data/Dataset/defect free/d9af7ef4823488ca1217516532.jpg,defect free,single_capture,4,4,0.99950194,True,defect free
+data/Dataset/defect free/dc68618c4006ae930939588233.jpg,defect free,single_capture,4,4,0.9961033,True,defect free
+data/Dataset/defect free/dcb72529982824d61345283131.jpg,defect free,single_capture,4,4,0.99883276,True,defect free
+data/Dataset/defect free/dd3b354853cb97021337423032.jpg,defect free,single_capture,4,4,0.9949379,True,defect free
+data/Dataset/defect free/de3292a2c4fa05a60934210722.jpg,defect free,single_capture,4,4,0.9987639,True,defect free
+data/Dataset/defect free/dfccec82a80c85391000124211.jpg,defect free,single_capture,4,4,0.9987791,True,defect free
+data/Dataset/defect free/e3cff9937c3377f81047039386.jpg,defect free,single_capture,4,4,0.99879396,True,defect free
+data/Dataset/defect free/e652009bbe002c2b0945411772.jpg,defect free,single_capture,4,4,0.9961718,True,defect free
+data/Dataset/defect free/ed67b4ee8989ab8f1331286041.jpg,defect free,single_capture,4,4,0.987818,True,defect free
+data/Dataset/defect free/ed79da20463172831219589832.jpg,defect free,single_capture,4,4,0.9966922,True,defect free
+data/Dataset/defect free/ee573157237bb0ef0842431216.jpg,defect free,single_capture,4,4,0.9990464,True,defect free
+data/Dataset/defect free/ef2a4962aee9ccaa1208345791.jpg,defect free,single_capture,4,4,0.99752384,True,defect free
+data/Dataset/defect free/f0891e904563c2e60825573231.jpg,defect free,single_capture,4,4,0.9995302,True,defect free
+data/Dataset/defect free/f1fbe80b0fa2ac761310031703.jpg,defect free,single_capture,4,4,0.95228195,True,defect free
+data/Dataset/defect free/f30111be0965944f1009313844.jpg,defect free,single_capture,4,4,0.9958656,True,defect free
+data/Dataset/defect free/f34fff1a80ed3d2d1535102541.jpg,defect free,single_capture,4,4,0.9777281,True,defect free
+data/Dataset/defect free/f474fbeab805d7281335393842.jpg,defect free,single_capture,4,4,0.99940944,True,defect free
+data/Dataset/defect free/f4e85e41afa4fdfa0908424771.jpg,defect free,single_capture,4,4,0.99882907,True,defect free
+data/Dataset/defect free/f636c8ee169f222a0906293882.jpg,defect free,single_capture,4,4,0.99991083,True,defect free
+data/Dataset/defect free/f6ea2a25e102d9540924344554.jpg,defect free,single_capture,4,4,0.99859124,True,defect free
+data/Dataset/defect free/f739036855457ef30913594596.jpg,defect free,single_capture,4,4,0.99947065,True,defect free
+data/Dataset/defect free/f906a59a55247ee10846285351.jpg,defect free,single_capture,4,4,0.9813984,True,defect free
+data/Dataset/defect free/f906f874d89db4c11510480153.jpg,defect free,single_capture,4,4,0.99008757,True,defect free
+data/Dataset/defect free/fb1a149f3e100eda1345283944.jpg,defect free,single_capture,4,4,0.9640372,True,defect free
+data/Dataset/defect free/fbce5cb533e6b3c31616384945.jpg,defect free,single_capture,4,4,0.99134105,True,defect free
+data/Dataset/defect free/fbe1aa9b1c79eea30853371812.jpg,defect free,single_capture,4,4,0.99990845,True,defect free
+data/Dataset/defect free/fce35c3f176157341056569824.jpg,defect free,single_capture,4,4,0.9947067,True,defect free
+data/Dataset/defect free/fd2f64394557cb950850421733.jpg,defect free,single_capture,4,4,0.9987085,True,defect free
+data/Dataset/defect free/fd8c0c2e48d4f2201048070492.jpg,defect free,single_capture,4,4,0.99890995,True,defect free
+data/Dataset/defect free/fdf6363a666ce70d0828442084.jpg,defect free,single_capture,4,4,0.9994598,True,defect free
+data/Dataset/defect free/ff81598cad4c33d80914093682.jpg,defect free,single_capture,4,4,0.99775714,True,defect free
+data/Dataset/defect free/ff8a4978c3fb81aa0828353922.jpg,defect free,single_capture,4,4,0.9998248,True,defect free
+data/Dataset/hole/10.jpg,hole,numbered_with_processed,5,6,0.7377111,False,horizontal
+data/Dataset/hole/10_processed (1).jpg,hole,numbered_with_processed,5,5,0.6191326,True,hole
+data/Dataset/hole/10_processed (2).jpg,hole,numbered_with_processed,5,5,0.91428494,True,hole
+data/Dataset/hole/10_processed (3).jpg,hole,numbered_with_processed,5,5,0.9672472,True,hole
+data/Dataset/hole/27.jpg,hole,numbered_with_processed,5,5,0.992322,True,hole
+data/Dataset/hole/27_processed (1).jpg,hole,numbered_with_processed,5,5,0.53873956,True,hole
+data/Dataset/hole/27_processed (2).jpg,hole,numbered_with_processed,5,5,0.7759507,True,hole
+data/Dataset/hole/27_processed (3).jpg,hole,numbered_with_processed,5,5,0.98903954,True,hole
+data/Dataset/hole/33.jpg,hole,numbered_with_processed,5,5,0.6422003,True,hole
+data/Dataset/hole/33_processed (1).jpg,hole,numbered_with_processed,5,5,0.99659073,True,hole
+data/Dataset/hole/33_processed (2).jpg,hole,numbered_with_processed,5,5,0.99723345,True,hole
+data/Dataset/hole/33_processed (3).jpg,hole,numbered_with_processed,5,5,0.9972625,True,hole
+data/Dataset/hole/34.jpg,hole,numbered_with_processed,5,5,0.59067905,True,hole
+data/Dataset/hole/34_processed (1).jpg,hole,numbered_with_processed,5,5,0.8222799,True,hole
+data/Dataset/hole/34_processed (2).jpg,hole,numbered_with_processed,5,5,0.9573592,True,hole
+data/Dataset/hole/34_processed (3).jpg,hole,numbered_with_processed,5,5,0.9971636,True,hole
+data/Dataset/hole/36.jpg,hole,numbered_with_processed,5,5,0.9836038,True,hole
+data/Dataset/hole/36_processed (1).jpg,hole,numbered_with_processed,5,5,0.8443988,True,hole
+data/Dataset/hole/36_processed (2).jpg,hole,numbered_with_processed,5,5,0.9608631,True,hole
+data/Dataset/hole/36_processed (3).jpg,hole,numbered_with_processed,5,5,0.9970023,True,hole
+data/Dataset/hole/44.jpg,hole,numbered_with_processed,5,5,0.6183278,True,hole
+data/Dataset/hole/44_processed (1).jpg,hole,numbered_with_processed,5,5,0.85037154,True,hole
+data/Dataset/hole/44_processed (2).jpg,hole,numbered_with_processed,5,5,0.991211,True,hole
+data/Dataset/hole/44_processed (3).jpg,hole,numbered_with_processed,5,5,0.9937936,True,hole
+data/Dataset/hole/45.jpg,hole,numbered_with_processed,5,5,0.9830042,True,hole
+data/Dataset/hole/45_processed (1).jpg,hole,numbered_with_processed,5,5,0.9599297,True,hole
+data/Dataset/hole/45_processed (2).jpg,hole,numbered_with_processed,5,5,0.9143751,True,hole
+data/Dataset/hole/45_processed (3).jpg,hole,numbered_with_processed,5,5,0.9967618,True,hole
+data/Dataset/hole/hole_2018-10-11 14_12_56.878692.jpg,hole,timestamp_chrono,5,5,0.5458747,True,hole
+data/Dataset/hole/hole_2018-10-11 14_14_44.917455.jpg,hole,timestamp_chrono,5,5,0.64151055,True,hole
+data/Dataset/hole/hole_2018-10-11 14_15_19.883078.jpg,hole,timestamp_chrono,5,5,0.81347036,True,hole
+data/Dataset/hole/hole_2018-10-11 14_16_22.179386.jpg,hole,timestamp_chrono,5,5,0.7062186,True,hole
+data/Dataset/hole/hole_2018-10-11 14_19_30.093112.jpg,hole,timestamp_chrono,5,5,0.9876938,True,hole
+data/Dataset/hole/hole_2018-10-11 14_20_13.557933.jpg,hole,timestamp_chrono,5,5,0.8054119,True,hole
+data/Dataset/hole/hole_2018-10-11 14_21_03.016893.jpg,hole,timestamp_chrono,5,5,0.9089014,True,hole
+data/Dataset/hole/line_2018-10-10 09_39_19.705109.jpg,hole,timestamp_session,5,7,0.864623,False,lines
+data/Dataset/horizontal/24.jpg,horizontal,numbered_with_processed,6,6,0.42044908,True,horizontal
+data/Dataset/horizontal/24_processed (1).jpg,horizontal,numbered_with_processed,6,3,0.95474017,False,Vertical
+data/Dataset/horizontal/24_processed (2).jpg,horizontal,numbered_with_processed,6,3,0.9032525,False,Vertical
+data/Dataset/horizontal/24_processed (3).jpg,horizontal,numbered_with_processed,6,3,0.6419754,False,Vertical
+data/Dataset/horizontal/32.jpg,horizontal,numbered_with_processed,6,6,0.85698605,True,horizontal
+data/Dataset/horizontal/32_processed (1).jpg,horizontal,numbered_with_processed,6,6,0.9991906,True,horizontal
+data/Dataset/horizontal/32_processed (2).jpg,horizontal,numbered_with_processed,6,6,0.99938977,True,horizontal
+data/Dataset/horizontal/32_processed (3).jpg,horizontal,numbered_with_processed,6,6,0.9988456,True,horizontal
+data/Dataset/horizontal/33.jpg,horizontal,numbered_with_processed,6,6,0.724852,True,horizontal
+data/Dataset/horizontal/33_processed (1).jpg,horizontal,numbered_with_processed,6,3,0.47225538,False,Vertical
+data/Dataset/horizontal/33_processed (2).jpg,horizontal,numbered_with_processed,6,6,0.8703439,True,horizontal
+data/Dataset/horizontal/33_processed (3).jpg,horizontal,numbered_with_processed,6,6,0.9480396,True,horizontal
+data/Dataset/horizontal/8.jpg,horizontal,numbered_with_processed,6,6,0.5042122,True,horizontal
+data/Dataset/horizontal/8_processed (1).jpg,horizontal,numbered_with_processed,6,6,0.8280618,True,horizontal
+data/Dataset/horizontal/8_processed (2).jpg,horizontal,numbered_with_processed,6,6,0.9880833,True,horizontal
+data/Dataset/horizontal/8_processed (3).jpg,horizontal,numbered_with_processed,6,6,0.9990658,True,horizontal
+data/Dataset/lines/line_2018-10-10 09_37_25.363732.jpg,lines,timestamp_session,7,5,0.58350337,False,hole
+data/Dataset/lines/line_2018-10-10 09_38_32.561990.jpg,lines,timestamp_session,7,7,0.8219869,True,lines
+data/Dataset/lines/line_2018-10-10 09_40_28.709467.jpg,lines,timestamp_session,7,7,0.8140207,True,lines
+data/Dataset/lines/line_2018-10-10 09_41_10.085189.jpg,lines,timestamp_session,7,7,0.9490828,True,lines
+data/Dataset/lines/line_2018-10-10 09_41_49.738887.jpg,lines,timestamp_session,7,7,0.7398032,True,lines
+data/Dataset/lines/line_2018-10-10 10_51_02.127462.jpg,lines,timestamp_chrono,7,7,0.9688712,True,lines
+data/Dataset/lines/line_2018-10-10 10_51_33.704789.jpg,lines,timestamp_chrono,7,7,0.6153992,True,lines
+data/Dataset/lines/line_2018-10-10 10_52_48.187857.jpg,lines,timestamp_chrono,7,7,0.98793054,True,lines
+data/Dataset/lines/line_2018-10-10 10_53_39.007376.jpg,lines,timestamp_chrono,7,7,0.9767716,True,lines
+data/Dataset/lines/line_2018-10-10 12_03_44.610053.jpg,lines,timestamp_chrono,7,7,0.5703059,True,lines
+data/Dataset/lines/line_2018-10-10 12_04_14.616832.jpg,lines,timestamp_chrono,7,7,0.944347,True,lines
+data/Dataset/lines/line_2018-10-10 12_04_47.643010.jpg,lines,timestamp_chrono,7,7,0.93514585,True,lines
+data/Dataset/lines/line_2018-10-10 12_05_29.974625.jpg,lines,timestamp_chrono,7,7,0.9196964,True,lines
+data/Dataset/lines/line_2018-10-10 12_06_10.550192.jpg,lines,timestamp_chrono,7,7,0.9493866,True,lines
+data/Dataset/lines/line_2018-10-10 12_06_43.855571.jpg,lines,timestamp_chrono,7,7,0.9860811,True,lines
+data/Dataset/lines/line_2018-10-10 12_07_14.907786.jpg,lines,timestamp_chrono,7,7,0.9562154,True,lines
+data/Dataset/lines/line_2018-10-10 12_07_51.280658.jpg,lines,timestamp_chrono,7,7,0.9439307,True,lines
+data/Dataset/stain/100.jpg,stain,paired_defectfree_stain,8,8,0.94664866,True,stain
+data/Dataset/stain/134.jpg,stain,paired_defectfree_stain,8,8,0.7379185,True,stain
+data/Dataset/stain/136.jpg,stain,paired_defectfree_stain,8,8,0.9926174,True,stain
+data/Dataset/stain/14.jpg,stain,paired_defectfree_stain,8,8,0.9998497,True,stain
+data/Dataset/stain/147.jpg,stain,paired_defectfree_stain,8,8,0.9952493,True,stain
+data/Dataset/stain/151.jpg,stain,paired_defectfree_stain,8,8,0.9988024,True,stain
+data/Dataset/stain/17.jpg,stain,paired_defectfree_stain,8,8,0.99992955,True,stain
+data/Dataset/stain/175.jpg,stain,paired_defectfree_stain,8,8,0.856425,True,stain
+data/Dataset/stain/176.jpg,stain,paired_defectfree_stain,8,8,0.9997682,True,stain
+data/Dataset/stain/186.jpg,stain,paired_defectfree_stain,8,8,0.9914909,True,stain
+data/Dataset/stain/2.jpg,stain,paired_defectfree_stain,8,8,0.99911183,True,stain
+data/Dataset/stain/200.jpg,stain,paired_defectfree_stain,8,8,0.9999069,True,stain
+data/Dataset/stain/201.jpg,stain,paired_defectfree_stain,8,8,0.9999471,True,stain
+data/Dataset/stain/207.jpg,stain,paired_defectfree_stain,8,8,0.99181014,True,stain
+data/Dataset/stain/214.jpg,stain,paired_defectfree_stain,8,8,0.9994368,True,stain
+data/Dataset/stain/221.jpg,stain,paired_defectfree_stain,8,8,0.9992174,True,stain
+data/Dataset/stain/229.jpg,stain,paired_defectfree_stain,8,8,0.98699236,True,stain
+data/Dataset/stain/230.jpg,stain,paired_defectfree_stain,8,8,0.9996948,True,stain
+data/Dataset/stain/240.jpg,stain,paired_defectfree_stain,8,4,0.65752137,False,defect free
+data/Dataset/stain/242.jpg,stain,paired_defectfree_stain,8,8,0.67734927,True,stain
+data/Dataset/stain/249.jpg,stain,paired_defectfree_stain,8,8,0.8834463,True,stain
+data/Dataset/stain/254.jpg,stain,paired_defectfree_stain,8,8,0.6385458,True,stain
+data/Dataset/stain/256.jpg,stain,paired_defectfree_stain,8,8,0.9044905,True,stain
+data/Dataset/stain/267.jpg,stain,paired_defectfree_stain,8,8,0.97829866,True,stain
+data/Dataset/stain/268.jpg,stain,paired_defectfree_stain,8,8,0.97941625,True,stain
+data/Dataset/stain/27.jpg,stain,paired_defectfree_stain,8,8,0.9979602,True,stain
+data/Dataset/stain/273.jpg,stain,paired_defectfree_stain,8,4,0.51357436,False,defect free
+data/Dataset/stain/274.jpg,stain,paired_defectfree_stain,8,8,0.6348361,True,stain
+data/Dataset/stain/277.jpg,stain,paired_defectfree_stain,8,8,0.9813602,True,stain
+data/Dataset/stain/284.jpg,stain,paired_defectfree_stain,8,8,0.9995919,True,stain
+data/Dataset/stain/29.jpg,stain,paired_defectfree_stain,8,8,0.95839906,True,stain
+data/Dataset/stain/291.jpg,stain,paired_defectfree_stain,8,8,0.99997103,True,stain
+data/Dataset/stain/296.jpg,stain,paired_defectfree_stain,8,8,0.999585,True,stain
+data/Dataset/stain/297.jpg,stain,paired_defectfree_stain,8,8,0.94875854,True,stain
+data/Dataset/stain/299.jpg,stain,paired_defectfree_stain,8,8,0.99992466,True,stain
+data/Dataset/stain/301.jpg,stain,paired_defectfree_stain,8,8,0.998889,True,stain
+data/Dataset/stain/310.jpg,stain,paired_defectfree_stain,8,8,0.99999654,True,stain
+data/Dataset/stain/329.jpg,stain,paired_defectfree_stain,8,8,0.98709524,True,stain
+data/Dataset/stain/340.jpg,stain,paired_defectfree_stain,8,8,0.9439785,True,stain
+data/Dataset/stain/342.jpg,stain,paired_defectfree_stain,8,8,0.8452523,True,stain
+data/Dataset/stain/350.jpg,stain,paired_defectfree_stain,8,8,0.9954342,True,stain
+data/Dataset/stain/361.jpg,stain,paired_defectfree_stain,8,8,0.56375647,True,stain
+data/Dataset/stain/372.jpg,stain,paired_defectfree_stain,8,8,0.98127216,True,stain
+data/Dataset/stain/377.jpg,stain,paired_defectfree_stain,8,4,0.58812976,False,defect free
+data/Dataset/stain/385.jpg,stain,paired_defectfree_stain,8,4,0.7655886,False,defect free
+data/Dataset/stain/386.jpg,stain,paired_defectfree_stain,8,4,0.7647862,False,defect free
+data/Dataset/stain/388.jpg,stain,paired_defectfree_stain,8,4,0.6619578,False,defect free
+data/Dataset/stain/390.jpg,stain,paired_defectfree_stain,8,8,0.7457531,True,stain
+data/Dataset/stain/394.jpg,stain,paired_defectfree_stain,8,8,0.91896236,True,stain
+data/Dataset/stain/395.jpg,stain,paired_defectfree_stain,8,8,0.97834134,True,stain
+data/Dataset/stain/44.jpg,stain,paired_defectfree_stain,8,8,0.89303625,True,stain
+data/Dataset/stain/46.jpg,stain,paired_defectfree_stain,8,4,0.7122244,False,defect free
+data/Dataset/stain/57.jpg,stain,paired_defectfree_stain,8,8,0.9909677,True,stain
+data/Dataset/stain/59.jpg,stain,paired_defectfree_stain,8,8,0.9637005,True,stain
+data/Dataset/stain/64.jpg,stain,paired_defectfree_stain,8,8,0.9236895,True,stain
+data/Dataset/stain/84.jpg,stain,paired_defectfree_stain,8,8,0.9973127,True,stain
+data/Dataset/stain/93.jpg,stain,paired_defectfree_stain,8,8,0.9469603,True,stain

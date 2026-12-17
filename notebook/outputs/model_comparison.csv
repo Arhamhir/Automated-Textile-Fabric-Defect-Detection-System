@@ -1,0 +1,5 @@
+Model,Params (M),Train time (s),Best epoch,Val macro-F1,Test accuracy,Test balanced acc,Test macro-F1,Test weighted-F1,Defect recall,Defect-free recall
+CNN baseline,0.39,83.0,15,0.796,0.899,0.798,0.808,0.899,0.778,0.958
+CNN + aug + weights,0.39,93.0,14,0.74,0.871,0.787,0.768,0.872,0.77,0.924
+MobileNetV3 (transfer),1.53,72.0,7,0.843,0.94,0.894,0.892,0.939,0.883,0.979
+MobileNetV3 + weights,1.53,70.0,5,0.826,0.938,0.897,0.883,0.938,0.889,0.958

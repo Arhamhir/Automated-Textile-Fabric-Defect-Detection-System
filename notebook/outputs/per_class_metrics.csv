@@ -1,0 +1,10 @@
+Class,Support,Precision,Recall,F1
+Broken stitch,13,1.0,0.615,0.762
+Needle mark,12,0.706,1.0,0.828
+Pinched fabric,12,1.0,1.0,1.0
+Vertical,16,0.789,0.938,0.857
+defect free,238,0.971,0.979,0.975
+hole,36,0.944,0.944,0.944
+horizontal,16,0.923,0.75,0.828
+lines,17,0.941,0.941,0.941
+stain,57,0.909,0.877,0.893
