@@ -1,22 +1,74 @@
-# local data / environments
+# ---------------------------------------------------------------------------
+# Local data and secrets
+# ---------------------------------------------------------------------------
 data/
-.venv/
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
 .env
+.env.*
+!.env.example
+*.pem
+*.key
 
-# frontend
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# Frontend / Node
+# ---------------------------------------------------------------------------
 frontend/node_modules/
 frontend/dist/
+frontend/.vite/
+frontend/coverage/
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# editor / OS
+# ---------------------------------------------------------------------------
+# Tests / browser artifacts
+# ---------------------------------------------------------------------------
+.playwright/
+test-results/
+playwright-report/
+
+# ---------------------------------------------------------------------------
+# Deployment / local tooling
+# ---------------------------------------------------------------------------
+.vercel/
+.cache/
+tmp/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ---------------------------------------------------------------------------
+# Editor / OS
+# ---------------------------------------------------------------------------
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
 
-# vercel / deployment
-.vercel/
-.env.*
+# Intentionally tracked for deployment and submission:
+#   outputs/final_model.pt
+#   docs/REPORT.pdf
+#   docs/REPORT.docx
+#   docs/assets/inspect_studio.png
